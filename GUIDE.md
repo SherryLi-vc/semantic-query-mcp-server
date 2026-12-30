@@ -82,3 +82,21 @@ snap=$("$py" -c 'import json,sys; print(json.load(open(sys.argv[1]))["snap"])' "
 完整结果在 `$work/results.json`。检查最上面的 counts，预期 3 条匹配、1 条冲突、4 条不确定。更换数据时不要沿用样例复核意见。不要把临时目录当长期存储，删除目录后对应的宿主配置会失效。
 
 Inspect counts in `$work/results.json`. Expect three matches, one conflict and four uncertain outcomes. Never apply these sample reviews to other records. The printed configuration refers to temporary paths and stops working when they are removed.
+
+<a id="browser-demo"></a>
+## 浏览器演示 / Browser demo
+
+从当前 main 分支下载源码，解压后打开 `docs/index.html`。保留旁边的三个 JS 文件。v0.1.0 压缩包里是旧的三张工单演示。
+
+Download the current main branch, extract it and open `docs/index.html` with the three adjacent JS files in place. The v0.1.0 archive contains the earlier three-ticket walkthrough.
+
+- [工单 / Tickets](https://sherryli-vc.github.io/semantic-query-mcp-server/?lang=zh) · [English](https://sherryli-vc.github.io/semantic-query-mcp-server/?lang=en)<br>
+  描述栏支持异响和杂音，分析栏支持轴承磨损、磨损导致异响。两栏同时填写时需同时满足。其他词查原文和译文，可用空格分隔关键词。只找字词时，“已排除”也可能搜到。<br>
+  Use “noise” in the problem field and “bearing wear” or “noise caused by bearing wear” in the notes. Both fields must match when filled. Other terms search source text and translations, including space-separated words. Text hits can include denials.
+- [记忆 / Memory](https://sherryli-vc.github.io/semantic-query-mcp-server/?lang=zh&scene=memory) · [English](https://sherryli-vc.github.io/semantic-query-mcp-server/?lang=en&scene=memory)<br>
+  时间是样例里的序号。关掉同步，回到 45，把记录截止时间从 40 调到 41。那杯拿铁在 40 时已经选了，41 时才记下来。先按时间确定偏好，再按人和原话筛选记录。<br>
+  Times are sample ticks. Unlink the sliders, set event time to 45 and move the recording cutoff from 40 to 41. The latte choice took effect at 40 but was recorded at 41. The preference reflects the timeline before filtering records by subject and words.
+
+演示范围是华东 MX 的 8 张样例工单和 5 条饮品记录。浏览器只查这些公开样例，不连接 MCP 服务，不做开放式模型推理。修改样例后可在基础环境运行 `python -m scripts.demo_index`，用项目的证据判断、条件组合与时间规则重新生成 `docs/samples.js`。
+
+The browser searches eight sample MX tickets from East China and five drink records. It does not connect to an MCP server or run an open-ended language model. After fixture changes, run `python -m scripts.demo_index` in the base environment to rebuild the browser index with the project's evidence, logic and time rules.
