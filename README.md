@@ -1,6 +1,6 @@
 # Semantic Query MCP
 
-**中文**　[English](README.en.md)
+**中文**　[English](README.en.md)　·　[**在线体验**](https://sherryli-vc.github.io/semantic-query-mcp-server/?lang=zh)
 
 [![Python 3.11.11](docs/media/python.svg)](pyproject.toml) [![Apache 2.0](docs/media/license.svg)](LICENSE)
 
@@ -13,7 +13,7 @@
   <img src="docs/media/evidence.svg" alt="工单 A 确认磨损，B 排除磨损，C 只是怀疑 / A confirms wear, B rules it out, C only suspects it">
 </picture>
 
-[下载 v0.1.0 源码](https://github.com/SherryLi-vc/semantic-query-mcp-server/releases/tag/v0.1.0)，解压后用浏览器打开[互动示例](docs/demo.html)，点选工单看原因。示例使用[前三张工单](examples/fields/data/service.jsonl)和[写好的答案](examples/fields/requests/service-labels.json)，无需联网。
+在[互动演示](https://sherryli-vc.github.io/semantic-query-mcp-server/?lang=zh)里点选工单，看看哪几个字改变了判断。示例使用[前三张工单](examples/fields/data/service.jsonl)和[预设答案](examples/fields/requests/service-labels.json)。也可以[下载源码](https://github.com/SherryLi-vc/semantic-query-mcp-server/releases/latest)，解压后打开 `docs/demo.html` 离线体验。
 
 - **分开查**：在故障描述里找异响，在检修结果里找磨损。[两者是否有关](examples/fields/requests/cause.json)要另查。
 - **看原话**：按记录编号找回原文，核对 AI 引用的那句话。

@@ -1,6 +1,6 @@
 # Semantic Query MCP
 
-[中文](README.md)　**English**
+[中文](README.md)　**English**　·　[**Try the live demo**](https://sherryli-vc.github.io/semantic-query-mcp-server/?lang=en)
 
 [![Python 3.11.11](docs/media/python.svg)](pyproject.toml) [![Apache 2.0](docs/media/license.svg)](LICENSE)
 
@@ -13,7 +13,7 @@ Three tickets mention bearing wear. Which one confirms it, which rules it out, a
   <img src="docs/media/evidence.svg" alt="工单 A 确认磨损，B 排除磨损，C 只是怀疑 / A confirms wear, B rules it out, C only suspects it">
 </picture>
 
-Open [docs/demo.html](docs/demo.html) in your browser after extracting the [v0.1.0 source archive](https://github.com/SherryLi-vc/semantic-query-mcp-server/releases/tag/v0.1.0). It uses the [first three tickets](examples/fields/data/service.jsonl) and [preset answers](examples/fields/requests/service-labels.json) offline.
+Choose a ticket in the [interactive demo](https://sherryli-vc.github.io/semantic-query-mcp-server/?lang=en) to see which words change the answer. It uses the [first three tickets](examples/fields/data/service.jsonl) and [preset answers](examples/fields/requests/service-labels.json). For offline use, [download the source](https://github.com/SherryLi-vc/semantic-query-mcp-server/releases/latest) and open `docs/demo.html`.
 
 - **Search by field**: Look for noise in the description and wear in the inspection notes. [Causation](examples/fields/requests/cause.json) needs a separate check.
 - **Read the source**: Use a record ID to check the exact words the assistant quoted.
