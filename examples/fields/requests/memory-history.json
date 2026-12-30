@@ -1,0 +1,21 @@
+{
+  "time_view": {
+    "mode": "history",
+    "at": 45,
+    "known_at": 45
+  },
+  "plan": {
+    "predicates": [
+      {
+        "id": "p",
+        "field": "utterance",
+        "text": "平常点不加奶的咖啡",
+        "name": "偏好",
+        "value": "美式",
+        "subject": "self"
+      }
+    ],
+    "expression": "p"
+  },
+  "timeline": true
+}

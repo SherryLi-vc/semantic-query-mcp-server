@@ -1,0 +1,10 @@
+{
+  "kind": ["Honeycrisp"],
+  "color": ["red", "yellow"],
+  "size": ["medium"],
+  "shape": ["round"],
+  "skin": ["smooth"],
+  "flavor": ["sweet", "tart"],
+  "bite": ["crisp"],
+  "juice": ["juicy"]
+}

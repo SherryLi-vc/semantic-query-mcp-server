@@ -1,0 +1,53 @@
+{
+  "schema_version": "1",
+  "dataset": "readings",
+  "source": "readings.csv",
+  "key": "id",
+  "revision": "rev",
+  "scope": "owner",
+  "withdrawn": "deleted",
+  "fields": {
+    "note": {
+      "role": "observation",
+      "language": "en",
+      "chunk": 64,
+      "stages": [
+        "lexical",
+        "embed",
+        "extract"
+      ],
+      "attributes": [
+        "state"
+      ],
+      "terms": []
+    }
+  },
+  "columns": {
+    "reading": [
+      "eq",
+      "ge",
+      "gt",
+      "lt",
+      "le"
+    ],
+    "day": [
+      "eq",
+      "le",
+      "ge"
+    ]
+  },
+  "temporal": null,
+  "index_version": "v1",
+  "pipeline": {
+    "encoder": "fastembed",
+    "version": "4883c5b4b17eb24a0f6290dbcb500a4f5a6e3481af7451077068504a1486dd45",
+    "dimension": 384,
+    "extractor": "rules",
+    "prompt": "v1",
+    "dictionary": "v1"
+  },
+  "column_types": {
+    "reading": "decimal",
+    "day": "date"
+  }
+}

@@ -1,0 +1,4 @@
+{"id": "a93467d3cd7ab20d", "text": "INSERT returned a row count of one. Final transaction outcome has not been reported."}
+{"id": "4d5cd3260a405611", "text": "写入时连接短暂中断，重连后确认事务已提交，新记录仍然存在。"}
+{"id": "53fb12e4ef1e3733", "text": "The transaction manager cancelled the insert and rolled it back. No new row survived."}
+{"id": "8bb7fb8161dd3dda", "text": "新行已写入当前会话，提交请求排队中，最终结果待确认。"}

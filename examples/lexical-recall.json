@@ -1,0 +1,19 @@
+{
+  "terms": [
+    "Honeycrisp",
+    "crisp",
+    "juicy"
+  ],
+  "max_extra": 3,
+  "synonyms": {
+    "crisp": [
+      "crunchy",
+      "清脆"
+    ],
+    "juicy": [
+      "full of juice",
+      "多汁"
+    ]
+  },
+  "operator": "AND"
+}

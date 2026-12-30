@@ -1,0 +1,137 @@
+{
+  "schema_version": "1",
+  "dataset": "service_events",
+  "source": "service_events.jsonl",
+  "key": "id",
+  "revision": "rev",
+  "scope": "owner",
+  "withdrawn": "deleted",
+  "fields": {
+    "description": {
+      "role": "observed",
+      "language": "mul",
+      "chunk": 64,
+      "stages": [
+        "lexical",
+        "embed",
+        "extract"
+      ],
+      "attributes": [
+        "症状"
+      ],
+      "terms": [
+        {
+          "phrase": "异响",
+          "name": "症状",
+          "value": "异响",
+          "state": "asserted",
+          "subject": "设备"
+        },
+        {
+          "phrase": "运转时有杂音",
+          "name": "症状",
+          "value": "异响",
+          "state": "asserted",
+          "subject": "设备"
+        },
+        {
+          "phrase": "转动有杂音",
+          "name": "症状",
+          "value": "异响",
+          "state": "asserted",
+          "subject": "设备"
+        },
+        {
+          "phrase": "Motor abnormal noise",
+          "name": "症状",
+          "value": "异响",
+          "state": "asserted",
+          "subject": "设备"
+        }
+      ]
+    },
+    "analysis": {
+      "role": "diagnosis",
+      "language": "mul",
+      "chunk": 64,
+      "stages": [
+        "lexical",
+        "embed",
+        "extract"
+      ],
+      "attributes": [
+        "失效",
+        "原因"
+      ],
+      "terms": [
+        {
+          "phrase": "拆查发现轴承磨耗",
+          "name": "失效",
+          "value": "轴承磨损",
+          "state": "confirmed",
+          "subject": "设备"
+        },
+        {
+          "phrase": "分析已排除轴承磨损",
+          "name": "失效",
+          "value": "轴承磨损",
+          "state": "denied",
+          "subject": "设备"
+        },
+        {
+          "phrase": "客户怀疑轴承磨损",
+          "name": "失效",
+          "value": "轴承磨损",
+          "state": "suspected",
+          "subject": "设备"
+        },
+        {
+          "phrase": "待拆检",
+          "name": "失效",
+          "value": "轴承磨损",
+          "state": "unknown",
+          "subject": "设备"
+        },
+        {
+          "phrase": "轴承磨损导致异响",
+          "name": "原因",
+          "value": "磨损导致异响",
+          "state": "confirmed",
+          "subject": "设备"
+        }
+      ]
+    }
+  },
+  "columns": {
+    "model": [
+      "eq"
+    ],
+    "region": [
+      "eq"
+    ],
+    "day": [
+      "ge",
+      "le"
+    ],
+    "description_event": [
+      "eq"
+    ],
+    "analysis_event": [
+      "eq"
+    ]
+  },
+  "temporal": null,
+  "index_version": "v1",
+  "pipeline": {
+    "encoder": "fastembed",
+    "version": "4883c5b4b17eb24a0f6290dbcb500a4f5a6e3481af7451077068504a1486dd45",
+    "dimension": 384,
+    "extractor": "rules",
+    "prompt": "v1",
+    "dictionary": "v1"
+  },
+  "event_keys": {
+    "description": "description_event",
+    "analysis": "analysis_event"
+  }
+}

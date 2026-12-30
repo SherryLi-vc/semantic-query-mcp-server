@@ -1,0 +1,50 @@
+[
+  {
+    "rid": "x3",
+    "field": "note",
+    "items": [
+      {
+        "field": "note",
+        "quote": "Stable",
+        "name": "state",
+        "value": "stable",
+        "subject": "sample",
+        "state": "asserted",
+        "start": 0,
+        "end": 6
+      }
+    ]
+  },
+  {
+    "rid": "x4",
+    "field": "note",
+    "items": [
+      {
+        "field": "note",
+        "quote": "Brief change",
+        "name": "state",
+        "value": "stable",
+        "subject": "sample",
+        "state": "denied",
+        "start": 0,
+        "end": 12
+      }
+    ]
+  },
+  {
+    "rid": "x5",
+    "field": "note",
+    "items": [
+      {
+        "field": "note",
+        "quote": "Stable",
+        "name": "state",
+        "value": "stable",
+        "subject": "sample",
+        "state": "asserted",
+        "start": 0,
+        "end": 6
+      }
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "filters": [
+    {
+      "field": "region",
+      "op": "eq",
+      "value": "华东"
+    },
+    {
+      "field": "model",
+      "op": "eq",
+      "value": "MX"
+    },
+    {
+      "field": "day",
+      "op": "ge",
+      "value": "2026-01-01"
+    }
+  ],
+  "plan": {
+    "predicates": [
+      {
+        "id": "c",
+        "field": "analysis",
+        "text": "磨损导致异响",
+        "name": "原因",
+        "value": "磨损导致异响",
+        "subject": "设备"
+      }
+    ],
+    "expression": "c"
+  }
+}

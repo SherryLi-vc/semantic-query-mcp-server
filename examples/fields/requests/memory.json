@@ -1,0 +1,20 @@
+{
+  "time_view": {
+    "mode": "as_of",
+    "at": 35,
+    "known_at": 35
+  },
+  "plan": {
+    "predicates": [
+      {
+        "id": "p",
+        "field": "utterance",
+        "text": "平常点不加奶的咖啡",
+        "name": "偏好",
+        "value": "美式",
+        "subject": "self"
+      }
+    ],
+    "expression": "p"
+  }
+}

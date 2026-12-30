@@ -1,0 +1,4 @@
+2026-01-02T10:00:00Z trace_id=i1 request_id=r1 pool exhausted
+  at connection.acquire
+2026-01-02T10:00:01Z trace_id=i1 request_id=r2 network failed
+2026-01-02T10:00:02Z trace_id=i1 request_id=r1 timeout due to pool exhaustion

@@ -1,0 +1,68 @@
+{
+  "dense": {
+    "repo": "Qdrant/paraphrase-multilingual-MiniLM-L12-v2-onnx-Q",
+    "commit": "faf4aa4225822f3bc6376869cb1164e8e3feedd0",
+    "license": "apache-2.0",
+    "files": {
+      "config.json": {
+        "rfilename": "config.json",
+        "blobId": "5b496dbbbe502a10e2d64525481c6f444d125403",
+        "size": 673,
+        "sha256": "c8ec081fdad2df991bf5abbf18418fec7a5cdaa421f60ffb060a30040b8c376f"
+      },
+      "model_optimized.onnx": {
+        "rfilename": "model_optimized.onnx",
+        "blobId": "0a7abaa98d206625d9b54ba3f837acb6c22ce8b0",
+        "size": 235052644,
+        "lfs": {
+          "sha256": "634d0f66c29dc934c8fa72b8a4fe91dd4d420a22f1d82a241058d4316e659a99",
+          "size": 235052644,
+          "pointerSize": 134
+        },
+        "sha256": "634d0f66c29dc934c8fa72b8a4fe91dd4d420a22f1d82a241058d4316e659a99"
+      },
+      "special_tokens_map.json": {
+        "rfilename": "special_tokens_map.json",
+        "blobId": "b1879d702821e753ffe4245048eee415d54a9385",
+        "size": 964,
+        "sha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835"
+      },
+      "tokenizer.json": {
+        "rfilename": "tokenizer.json",
+        "blobId": "22623d38d9b8f6d777608968cb3530e963df53c8",
+        "size": 17083009,
+        "lfs": {
+          "sha256": "fa685fc160bbdbab64058d4fc91b60e62d207e8dc60b9af5c002c5ab946ded00",
+          "size": 17083009,
+          "pointerSize": 133
+        },
+        "sha256": "fa685fc160bbdbab64058d4fc91b60e62d207e8dc60b9af5c002c5ab946ded00"
+      },
+      "tokenizer_config.json": {
+        "rfilename": "tokenizer_config.json",
+        "blobId": "6af3e8bba20e4425103afb1ae3dee3cacdbe7afb",
+        "size": 1416,
+        "sha256": "0666eebf692422757e1dddf3c9fb1ded73ba3dc726c5828671fc89e45bf3609f"
+      }
+    }
+  },
+  "sparse": {
+    "repo": "Qdrant/bm25",
+    "commit": "22b8d2af71a76161e18dd432d2cee0eefa66e412",
+    "license": "apache-2.0",
+    "files": {
+      "config.json": {
+        "rfilename": "config.json",
+        "blobId": "9e26dfeeb6e641a33dae4961196235bdb965b21b",
+        "size": 2,
+        "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "english.txt": {
+        "rfilename": "english.txt",
+        "blobId": "1280aa3b08d64b846272b2d23314377200db36e9",
+        "size": 936,
+        "sha256": "019f104ba2ed07436d05f9cdd3383034ad66014edc27fc651f837e1a038b6451"
+      }
+    }
+  }
+}

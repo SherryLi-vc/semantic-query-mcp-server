@@ -1,0 +1,4 @@
+[
+  {"field":"utterance","text":"我平时喝美式。","limit":1,"expected_ids":["m1"],"time_view":{"mode":"as_of","at":35,"known_at":35}},
+  {"field":"utterance","text":"以后都换成拿铁。","limit":1,"expected_ids":["m3"],"time_view":{"mode":"current","at":45,"known_at":45}}
+]

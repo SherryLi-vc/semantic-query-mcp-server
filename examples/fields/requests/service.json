@@ -1,0 +1,45 @@
+{
+  "filters": [
+    {
+      "field": "region",
+      "op": "eq",
+      "value": "华东"
+    },
+    {
+      "field": "model",
+      "op": "eq",
+      "value": "MX"
+    },
+    {
+      "field": "day",
+      "op": "ge",
+      "value": "2026-01-01"
+    }
+  ],
+  "plan": {
+    "predicates": [
+      {
+        "id": "a",
+        "field": "description",
+        "text": "异响",
+        "name": "症状",
+        "value": "异响",
+        "subject": "设备"
+      },
+      {
+        "id": "b",
+        "field": "analysis",
+        "text": "轴承磨损",
+        "name": "失效",
+        "value": "轴承磨损",
+        "subject": "设备"
+      }
+    ],
+    "expression": {
+      "and": [
+        "a",
+        "b"
+      ]
+    }
+  }
+}

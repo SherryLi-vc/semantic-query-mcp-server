@@ -1,0 +1,83 @@
+{
+  "schema_version": "1",
+  "dataset": "memory",
+  "source": "memory.jsonl",
+  "key": "id",
+  "revision": "rev",
+  "scope": "owner",
+  "withdrawn": "deleted",
+  "fields": {
+    "utterance": {
+      "role": "conversation",
+      "language": "mul",
+      "chunk": 64,
+      "stages": [
+        "lexical",
+        "embed",
+        "extract"
+      ],
+      "attributes": [
+        "偏好"
+      ],
+      "terms": [
+        {
+          "phrase": "我平时喝美式。",
+          "name": "偏好",
+          "value": "美式",
+          "state": "asserted",
+          "subject": "self"
+        },
+        {
+          "phrase": "这周先喝茶。",
+          "name": "偏好",
+          "value": "茶",
+          "state": "asserted",
+          "subject": "self"
+        },
+        {
+          "phrase": "以后都换成拿铁。",
+          "name": "偏好",
+          "value": "拿铁",
+          "state": "asserted",
+          "subject": "self"
+        },
+        {
+          "phrase": "同事喜欢美式。",
+          "name": "偏好",
+          "value": "美式",
+          "state": "quoted",
+          "subject": "peer"
+        }
+      ]
+    }
+  },
+  "columns": {
+    "subject": [
+      "eq"
+    ],
+    "turn": [
+      "eq"
+    ],
+    "slot": [
+      "eq"
+    ]
+  },
+  "temporal": {
+    "subject": "subject",
+    "slot": "slot",
+    "value": "value",
+    "occurred": "occurred",
+    "recorded": "recorded",
+    "until": "until",
+    "replaces": "replaces"
+  },
+  "index_version": "v1",
+  "pipeline": {
+    "encoder": "fastembed",
+    "version": "4883c5b4b17eb24a0f6290dbcb500a4f5a6e3481af7451077068504a1486dd45",
+    "dimension": 384,
+    "extractor": "rules",
+    "prompt": "v1",
+    "dictionary": "v1"
+  }
+}

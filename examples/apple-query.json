@@ -1,0 +1,10 @@
+{"required_constraints":[
+{"id":"kind","definition":"The apple is a Honeycrisp."},
+{"id":"color","definition":"The apple is predominantly red with some yellow."},
+{"id":"size","definition":"The apple is medium sized."},
+{"id":"shape","definition":"The apple is round."},
+{"id":"skin","definition":"The apple's skin is smooth."},
+{"id":"flavor","definition":"The flavor is mainly sweet with slight tartness."},
+{"id":"bite","definition":"The apple's flesh is crisp."},
+{"id":"juice","definition":"The apple is juicy."}
+],"search_mode":"exhaustive"}

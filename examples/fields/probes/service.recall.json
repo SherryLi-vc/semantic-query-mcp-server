@@ -1,0 +1,4 @@
+[
+  {"field":"description","text":"运行异响","limit":2,"expected_ids":["e"]},
+  {"field":"analysis","text":"拆查发现轴承磨耗","limit":3,"expected_ids":["a","different","h"]}
+]

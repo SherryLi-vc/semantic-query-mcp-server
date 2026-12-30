@@ -1,0 +1,9 @@
+{
+  "required_constraints": [
+    {
+      "id": "persist",
+      "definition": "这次操作插入的新记录已成功提交并保留在数据库中。判断的是最终结果。只有明确证实该结果不成立才算矛盾。若只报告中间步骤且最终结果未定，则信息不足。"
+    }
+  ],
+  "search_mode": "exhaustive"
+}

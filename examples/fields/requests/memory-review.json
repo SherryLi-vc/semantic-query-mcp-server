@@ -1,0 +1,81 @@
+[
+  {
+    "rid": "m1",
+    "field": "utterance",
+    "items": [
+      {
+        "field": "utterance",
+        "quote": "我平时喝美式。",
+        "name": "偏好",
+        "value": "美式",
+        "subject": "self",
+        "state": "asserted",
+        "start": 0,
+        "end": 7
+      }
+    ]
+  },
+  {
+    "rid": "m2",
+    "field": "utterance",
+    "items": [
+      {
+        "field": "utterance",
+        "quote": "这周先喝茶。",
+        "name": "偏好",
+        "value": "茶",
+        "subject": "self",
+        "state": "asserted",
+        "start": 0,
+        "end": 6
+      }
+    ]
+  },
+  {
+    "rid": "m3",
+    "field": "utterance",
+    "items": [
+      {
+        "field": "utterance",
+        "quote": "以后都换成拿铁。",
+        "name": "偏好",
+        "value": "拿铁",
+        "subject": "self",
+        "state": "asserted",
+        "start": 0,
+        "end": 8
+      }
+    ]
+  },
+  {
+    "rid": "m4",
+    "field": "utterance",
+    "items": [
+      {
+        "field": "utterance",
+        "quote": "同事喜欢美式。",
+        "name": "偏好",
+        "value": "美式",
+        "subject": "peer",
+        "state": "quoted",
+        "start": 0,
+        "end": 7
+      }
+    ]
+  },
+  {
+    "rid": "m5",
+    "field": "utterance",
+    "items": []
+  },
+  {
+    "rid": "m6",
+    "field": "utterance",
+    "items": []
+  },
+  {
+    "rid": "m7",
+    "field": "utterance",
+    "items": []
+  }
+]

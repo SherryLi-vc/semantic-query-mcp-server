@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 324" width="840" height="324" role="img" aria-labelledby="title">
+<title id="title">工单原话和判断 / Ticket evidence and conclusions</title>
+<rect width="840" height="324" fill="#f8f7f2"/>
+<g fill="#202d2b" font-family="system-ui,PingFang SC,sans-serif">
+<g font-size="17" fill="#50615b"><text x="32" y="40">分析原文 / Ticket notes</text><text x="568" y="40">判断 / Finding</text></g>
+<path d="M32 58H808M32 142H808M32 226H808" stroke="#ccd3cc"/>
+<path stroke="#f2d994" stroke-width="30" d="M32 88h104M32 172h130M32 256h104"/>
+<g font-family="Songti SC,STSong,serif" font-size="26"><text x="32" y="97">拆查发现轴承磨耗</text><text x="32" y="181">分析已排除轴承磨损</text><text x="32" y="265">客户怀疑轴承磨损</text></g>
+<g font-size="22" fill="#155949" font-weight="600"><text x="568" y="97">确认磨损</text><text x="568" y="181">排除磨损</text><text x="568" y="265">还不能确定</text></g>
+<g font-size="18" fill="#50615b"><text x="32" y="124">Inspection confirmed bearing wear</text><text x="32" y="208">Analysis ruled out bearing wear</text><text x="32" y="292">Customer suspects bearing wear</text>
+<text x="568" y="124">Confirmed</text><text x="568" y="208">Ruled out</text><text x="568" y="292">Uncertain</text></g></g></svg>

@@ -1,0 +1,10 @@
+{
+  "provenance": "Synthetic example labels for regression tests. Not an independent evaluation.",
+  "status": {
+    "orchard": "MATCH",
+    "ridge": "UNKNOWN",
+    "hill": "CONFLICT",
+    "grove": "MATCH",
+    "valley": "CONFLICT"
+  }
+}

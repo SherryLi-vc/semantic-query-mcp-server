@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 352" width="360" height="352" role="img" aria-label="三张工单 / Three tickets">
+<rect width="360" height="352" fill="#f8f7f2"/>
+<g fill="#202d2b" font-family="system-ui,PingFang SC,sans-serif">
+<path d="M16 120H344M16 232H344" stroke="#ccd3cc"/>
+<g transform="translate(16 8)">
+<rect y="10" width="84" height="24" fill="#f2d994"/>
+<text y="30" font-size="21" font-family="Songti SC,serif">拆查发现轴承磨耗</text>
+<text y="54" font-size="15" fill="#50615b">Inspection confirmed bearing wear</text>
+<text y="88" font-size="16" font-weight="600" fill="#155949">确认磨损 / Confirmed</text></g>
+<g transform="translate(16 120)">
+<rect y="10" width="105" height="24" fill="#f2d994"/>
+<text y="30" font-size="21" font-family="Songti SC,serif">分析已排除轴承磨损</text>
+<text y="54" font-size="15" fill="#50615b">Analysis ruled out bearing wear</text>
+<text y="88" font-size="16" font-weight="600" fill="#155949">排除磨损 / Ruled out</text></g>
+<g transform="translate(16 232)">
+<rect y="10" width="84" height="24" fill="#f2d994"/>
+<text y="30" font-size="21" font-family="Songti SC,serif">客户怀疑轴承磨损</text>
+<text y="54" font-size="15" fill="#50615b">Customer suspects bearing wear</text>
+<text y="88" font-size="16" font-weight="600" fill="#155949">还不能确定 / Uncertain</text></g>
+</g></svg>

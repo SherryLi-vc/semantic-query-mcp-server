@@ -1,0 +1,7 @@
+2026-03-01T03:00:00Z trace_id=t1 request_id=reqA Upload timed out.
+2026-03-01T03:00:01Z trace_id=t1 request_id=reqB DNS failure ruled out.
+2026-03-01T03:00:02Z trace_id=t1 request_id=reqA Root cause of the upload timeout: DNS resolution failed.
+2026-03-01T03:00:03Z trace_id=t2 request_id=reqC Upload timed out.
+2026-03-01T03:00:04Z trace_id=t2 request_id=reqC DNS failure was NOT the cause of the upload timeout.
+2026-03-01T03:00:05Z trace_id=t3 request_id=reqD Upload timed out.
+2026-03-01T03:00:06Z trace_id=t3 request_id=reqD A DNS error was observed for another service.

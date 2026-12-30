@@ -1,0 +1,230 @@
+[
+  {
+    "rid": "a",
+    "field": "description",
+    "items": [
+      {
+        "field": "description",
+        "quote": "运转时有杂音",
+        "name": "症状",
+        "value": "异响",
+        "subject": "设备",
+        "state": "asserted",
+        "start": 0,
+        "end": 6
+      }
+    ]
+  },
+  {
+    "rid": "a",
+    "field": "analysis",
+    "items": [
+      {
+        "field": "analysis",
+        "quote": "拆查发现轴承磨耗",
+        "name": "失效",
+        "value": "轴承磨损",
+        "subject": "设备",
+        "state": "confirmed",
+        "start": 0,
+        "end": 8
+      }
+    ]
+  },
+  {
+    "rid": "b",
+    "field": "description",
+    "items": [
+      {
+        "field": "description",
+        "quote": "异响",
+        "name": "症状",
+        "value": "异响",
+        "subject": "设备",
+        "state": "asserted",
+        "start": 0,
+        "end": 2
+      }
+    ]
+  },
+  {
+    "rid": "b",
+    "field": "analysis",
+    "items": [
+      {
+        "field": "analysis",
+        "quote": "分析已排除轴承磨损",
+        "name": "失效",
+        "value": "轴承磨损",
+        "subject": "设备",
+        "state": "denied",
+        "start": 0,
+        "end": 9
+      }
+    ]
+  },
+  {
+    "rid": "c",
+    "field": "description",
+    "items": [
+      {
+        "field": "description",
+        "quote": "转动有杂音",
+        "name": "症状",
+        "value": "异响",
+        "subject": "设备",
+        "state": "asserted",
+        "start": 0,
+        "end": 5
+      }
+    ]
+  },
+  {
+    "rid": "c",
+    "field": "analysis",
+    "items": [
+      {
+        "field": "analysis",
+        "quote": "客户怀疑轴承磨损",
+        "name": "失效",
+        "value": "轴承磨损",
+        "subject": "设备",
+        "state": "suspected",
+        "start": 0,
+        "end": 8
+      }
+    ]
+  },
+  {
+    "rid": "d",
+    "field": "description",
+    "items": [
+      {
+        "field": "description",
+        "quote": "Motor abnormal noise",
+        "name": "症状",
+        "value": "异响",
+        "subject": "设备",
+        "state": "asserted",
+        "start": 0,
+        "end": 20
+      }
+    ]
+  },
+  {
+    "rid": "d",
+    "field": "analysis",
+    "items": [
+      {
+        "field": "analysis",
+        "quote": "待拆检",
+        "name": "失效",
+        "value": "轴承磨损",
+        "subject": "设备",
+        "state": "unknown",
+        "start": 0,
+        "end": 3
+      }
+    ]
+  },
+  {
+    "rid": "e",
+    "field": "description",
+    "items": [
+      {
+        "field": "description",
+        "quote": "运行异响",
+        "name": "症状",
+        "value": "异响",
+        "subject": "设备",
+        "state": "asserted",
+        "start": 0,
+        "end": 4
+      }
+    ]
+  },
+  {
+    "rid": "e",
+    "field": "analysis",
+    "items": [
+      {
+        "field": "analysis",
+        "quote": "轴承磨损导致异响",
+        "name": "失效",
+        "value": "轴承磨损",
+        "subject": "设备",
+        "state": "confirmed",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "field": "analysis",
+        "quote": "轴承磨损导致异响",
+        "name": "原因",
+        "value": "磨损导致异响",
+        "subject": "设备",
+        "state": "confirmed",
+        "start": 0,
+        "end": 8
+      }
+    ]
+  },
+  {
+    "rid": "f",
+    "field": "description",
+    "items": [
+      {
+        "field": "description",
+        "quote": "异响",
+        "name": "症状",
+        "value": "异响",
+        "subject": "设备",
+        "state": "asserted",
+        "start": 0,
+        "end": 2
+      }
+    ]
+  },
+  {
+    "rid": "h",
+    "field": "description",
+    "items": [
+      {
+        "field": "description",
+        "quote": "运转时有杂音",
+        "name": "症状",
+        "value": "异响",
+        "subject": "设备",
+        "state": "asserted",
+        "start": 0,
+        "end": 6
+      }
+    ]
+  },
+  {
+    "rid": "h",
+    "field": "analysis",
+    "items": [
+      {
+        "field": "analysis",
+        "quote": "拆查发现轴承磨耗",
+        "name": "失效",
+        "value": "轴承磨损",
+        "subject": "设备",
+        "state": "confirmed",
+        "start": 0,
+        "end": 8
+      }
+    ]
+  },
+  {
+    "rid": "g",
+    "field": "description",
+    "items": []
+  },
+  {
+    "rid": "g",
+    "field": "analysis",
+    "items": []
+  }
+]

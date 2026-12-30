@@ -1,0 +1,26 @@
+{
+  "filters": [
+    {
+      "field": "reading",
+      "op": "ge",
+      "value": "10"
+    },
+    {
+      "field": "day",
+      "op": "le",
+      "value": "2024-02-29"
+    }
+  ],
+  "plan": {
+    "predicates": [
+      {
+        "id": "p",
+        "field": "note",
+        "text": "No change",
+        "name": "state",
+        "value": "stable"
+      }
+    ],
+    "expression": "p"
+  }
+}
